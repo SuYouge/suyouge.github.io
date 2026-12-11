@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f5f3ec">
+    <title>正在装修 · Low Tech Land</title>
+    <style>
+      :root {
+        color-scheme: light;
+        font-family: system-ui, "PingFang SC", "Microsoft YaHei", sans-serif;
+        color: #23251f;
+        background: #f5f3ec;
+      }
+
+      * { box-sizing: border-box; }
+
+      body {
+        margin: 0;
+        min-height: 100vh;
+        min-height: 100svh;
+        display: grid;
+        place-items: center;
+        padding: 1.5rem;
+      }
+
+      main {
+        width: min(100%, 36rem);
+        overflow: hidden;
+        border: 2px solid currentColor;
+        border-radius: 0.65rem;
+        background: #ffcf54;
+        box-shadow: 0.35rem 0.35rem 0 #23251f;
+      }
+
+      .notice { padding: clamp(1.5rem, 6vw, 3.5rem); }
+
+      .name {
+        margin: 0;
+        font-size: 0.875rem;
+        font-weight: 650;
+        letter-spacing: 0.06em;
+      }
+
+      h1 {
+        margin: 1.75rem 0 0.8rem;
+        font-size: clamp(2.25rem, 8vw, 4.5rem);
+        line-height: 1.15;
+      }
+
+      .message { margin: 0; line-height: 1.8; }
+
+      main::after {
+        content: "";
+        display: block;
+        height: 0.85rem;
+        border-top: 2px solid currentColor;
+        background: repeating-linear-gradient(125deg, currentColor 0 0.8rem, transparent 0.8rem 1.6rem);
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <div class="notice">
+        <p class="name" lang="en">Low Tech Land</p>
+        <h1>正在装修</h1>
+        <p class="message">我在这里试一些新东西，过段时间再来看看。</p>
+      </div>
+    </main>
+  </body>
+</html>

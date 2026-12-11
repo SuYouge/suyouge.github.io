@@ -1,6 +1,8 @@
 # Low Tech Land
 
-A lightweight personal blog built with [Eleventy](https://www.11ty.dev/) and deployed to GitHub Pages.
+The [live site](https://suyouge.github.io/) currently displays a renovation notice. Edit `site/index.html` to change the public homepage and keep new static site files in `site/`.
+
+The original blog uses [Eleventy](https://www.11ty.dev/). The instructions below describe how to run it locally.
 
 The visual system is adapted from the **Main Stage** stylesheet of [Style Stage](https://stylestage.dev/) by Stephanie Eckles. See [STYLE-ATTRIBUTION.md](./STYLE-ATTRIBUTION.md) for licensing and attribution.
 
@@ -84,10 +86,4 @@ Raw HTML and JavaScript are enabled in Markdown. Small one-off scripts may use a
 
 ## Deployment
 
-Pushes to `main` trigger `.github/workflows/deploy.yml`. GitHub Actions installs dependencies, builds `dist/`, uploads the Pages artifact, and deploys it to <https://suyouge.github.io/>.
-
-Before publishing, run:
-
-```bash
-npm run build
-```
+Pushes to `main` trigger `.github/workflows/deploy.yml`. GitHub Actions publishes the contents of `site/` directly to GitHub Pages. To preview that directory locally, run `python3 -m http.server 8000 --directory site` and open <http://localhost:8000/>.
